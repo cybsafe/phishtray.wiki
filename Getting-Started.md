@@ -8,7 +8,7 @@ Bash the box
 `docker exec -it phishtray_web_1 bash`
 
 Run DB migrations
-`python migrate`
+`python manage.py migrate`
 
 Run the server
 `python manage.py runserver 0.0.0.0:8000`
