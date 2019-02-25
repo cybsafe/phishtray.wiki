@@ -35,6 +35,77 @@ You can change user details such as their username and personal details.
 You can also set specific permissions - say you want to give someone the ability to be an admin without them being a super user. You can do that by choosing specific permissions 
 <Insert Screenshot> 
 
+# Setting up an experiment 
+
+To set up an experiment, the experiment administrator needs to go through a number of steps: 
+
+1. Login and open admin panel. 
+2. Set up the experiment: 
+   2.1. Add demographics questions
+   2.2. Add experiment emails. 
+        2.2.1. Sender, subject, body.
+        2.2.2. Type of email (malicious/normal) 
+        2.2.3. Select corresponding attachments 
+        2.2.4. Select corresponding replies 
+   2.3. Add email replies 
+   2.4. Add tasks 
+   2.5. Complete experiment details 
+        2.5.1. Experiment title 
+        2.5.2. Experiment description 
+        2.5.3. Experiment introduction/participant briefing 
+        2.5.4. Experiment afterword/participant debrief 
+        2.5.5. Experiment length 
+        2.5.6. Select demographics questions 
+        2.5.7. Select experiment emails 
+        2.5.8. Select attachment files 
+3. Get experiment unique link. 
+
+## 1. Getting admin panel access 
+To get admin panel access contact an experiment administrator. 
+
+## 2. Setting up an experiment 
+### 2.1. Adding demographics questions: 
+
+There's two actions you can perform in the Demographics panel - add and remove questions. 
+
+* To **add** demographics questions, go to **Exercise > Demographics Infos>Add demographics info**  
+
+There you will be asked to define the question type: 
+
+* **Number** denotes a question that will require a numeric answer, such as _"How old are you?"_. 
+
+* **String** denotes a question that will require a text-based answer, such as _"Where are you from?"_. 
+
+Ignore the Require filed at the moment, it's a feature that still needs to be implemented. 
+
+### 2.2. Adding experiment emails. 
+
+To add experiment emails, go to **Home>Exercise>Exercise emails** 
+and click on **Add Exercise Email** tab. Here, you will need to populate each individual email shown in the experiment with the following data: 
+
+* Subject 
+* From address (the email address of the sender) 
+* From name (name of the sender) 
+* From profile img url (link to the email profile picture of the sender)
+* From role (role of the sender within the company thei represent). 
+* To address (email address of the recipient) 
+* To name (name of the recipient) 
+* To profile img url (link to the email profile picture of the recipient) 
+* To role (role of the recipient) 
+* Phish type: there's a dropdown menu with 3 types of phishing - regular, phishing and e-tray. 
+** Regular ** - normal email, not phishing email. 
+** Phishing ** - phishing email
+** E-tray** - ignore this option for the time being. 
+* Content - this is the body of the email. 
+* Attachments - if you wish to upload any attachments, click on the + button, enter the details and the attachment URL. 
+* Replies - Select the replies you want to appear in this email, or create a new one by clicking the + button. 
+* Belongs to - If the email is part of an email thread, then select the main email in that thread, otherwise select the email itself. 
+* Sort order - Select the order number in the thread. 
+
+
+
+
+
 # FAQ 
 
 1. How do I send an experiment link to participants? 
