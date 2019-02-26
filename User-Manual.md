@@ -6,15 +6,13 @@ You can log in via www.emtray.com/admin with your given credentials. The intende
 
 # Setting up a User 
 
-<Insert Screenshot> 
-The first step into creating a user is going to emtray.com/admin, and clicking on **Users** (or simply going to https://www.emtray.com/admin/auth/user/ ). Everything should be straightforward from that point onwards: 
 
-1. Choose a username
-2. Choose a password 
-3. Confirm the password 
-4. Save and continue to a different part of the app, or keep adding more users. 
+The first step into creating a user is going to emtray.com/admin, and clicking on **users** (or simply going to https://www.emtray.com/admin/auth/user/ ). Everything should be straightforward from that point onwards: 
 
-<Insert Screenshot> 
+                 1. Choose a username
+                 2. Choose a password 
+                 3. Confirm the password 
+                 4. Save and continue to a different part of the app, or keep adding more users. 
 
 By default, the user created is not an admin. They won't be able to log in to the admin panel. To do that, you must change their user permissions. 
 
@@ -23,11 +21,13 @@ By default, the user created is not an admin. They won't be able to log in to th
 Perhaps you've created a user that doesn't have all the permissions you do and they should. Or perhaps the user has access to modify too many things, and that might be dangerous to your experiment. Don't worry, there's a simple way to fix those issues - Once a user is set up, return to **Home › Authentication and Authorization › Users** and click on the specific user. You will see there's a number of actions you can perform from this panel, namely: 
 
 1. **View Action History**
+
 You can view the main actions a user has performed by clicking History on the top right 
-<Insert Screenshot> 
+
 2. **Change User Details** 
+
 You can change user details such as their username and personal details. 
-<Insert Screenshot> 
+ 
 3. **Change User Permissions** 
 
 * **Active** Status - keep active unless you know a user won't be on the platform. 
@@ -35,7 +35,6 @@ You can change user details such as their username and personal details.
 * **Super User** Status - the user will be able to do *anything* on the platform - they will have access to all experiments created and will have permission to modify any content. 
 
 You can also set specific permissions - say you want to give someone the ability to be an admin without them being a super user. You can do that by choosing specific permissions 
-<Insert Screenshot> 
 
 ***
 
