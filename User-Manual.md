@@ -11,8 +11,17 @@ The first step into creating a user is going to emtray.com/admin, and clicking o
 
                  1. Choose a username
                  2. Choose a password 
-                 3. Confirm the password 
-                 4. Save and continue to a different part of the app, or keep adding more users. 
+                 3. Confirm the password
+                 4. Save
+
+The platform will redirect you to a new user page where you can add more information about the user, such as: 
+
+                 1. First Name 
+                 2. Last Name 
+                 3. Email address 
+                 4. Organisation (if there isn't one, click on the Plus and create it). 
+
+Users will only be able to see platform wide experiments or experiments created within their organisation. If they don't belong to an organisation, they will only the platform wide experiments. No one will see the experiments they create either. 
 
 By default, the user created is not an admin. They won't be able to log in to the admin panel. To do that, you must change their user permissions. 
 
@@ -44,32 +53,45 @@ To set up an experiment, the experiment administrator needs to go through a numb
 
 1. Login and open admin panel. 
 
-2. Set up the experiment: 
+2. Go to Exercises. 
 
-   2.1. Add demographics questions
+   2.1 Copy and enhance an existing experiment 
+   
+   If you want to use an experiment that has already been added to the platform and you have access to, you need to go to Home>Exercise>Exercises and select your experiment. Click on the experiment ID and click on "Copy Exercise". A copy of the exercise will be made so you can deploy it within your organisation. Any administrator user within your organisation will be able to see and edit this experiment. 
 
-   2.2. Add experiment emails. 
+   2.2 Create an experiment from scratch 
 
-        2.2.1. Sender, subject, body.
-        2.2.2. Type of email (malicious/normal) 
-        2.2.3. Select corresponding attachments 
-        2.2.4. Select corresponding replies 
-        2.2.5. Add email proprieties 
+       2.2.1. Add demographics questions
 
-   2.3. Add email replies 
+       2.2.2. Add experiment emails. 
 
-   2.4. Add tasks 
+         2.2.2.1. Organisation, Sender, subject, body.
+         2.2.2.2. Type of email (malicious/normal) 
+         2.2.2.3. Select corresponding attachments 
+         2.2.2.4. Select corresponding replies 
+         2.2.2.5. Add email proprieties 
 
-   2.5. Complete experiment details 
+       2.2.3. Add email replies 
 
-        2.5.1. Experiment title 
-        2.5.2. Experiment description 
-        2.5.3. Experiment introduction/participant briefing 
-        2.5.4. Experiment afterword/participant debrief 
-        2.5.5. Experiment length 
-        2.5.6. Select demographics questions 
-        2.5.7. Select experiment emails 
-        2.5.8. Select attachment files 
+       2.2.4. Add tasks 
+
+       2.2.5. Complete experiment details 
+
+         2.2.5.1. Organisation and Experiment title 
+         2.2.5.2. Experiment description 
+         2.2.5.3. Experiment introduction/participant briefing 
+         2.2.5.4. Experiment afterword/participant debrief 
+         2.2.5.5. Experiment length 
+         2.2.5.6. Select demographics questions 
+         2.2.5.7. Select experiment emails 
+         2.2.5.8. Select attachment files 
+         2.2.5.9. Add Training link so that participants that receive debrief can be sent to a training website of your choice. 
+         2.2.5.10. Choose whether participants will get any debrief on how they performed with regards to phishing emails.
+
+       2.2.6. Add experiment trials 
+
+         This feature was created to allow the testing of multiple similar experiments (i.e. experiments with a few extra emails but the same storyline, experiments with or without debrief etc). 
+         If you want to create a trial for your experiment, click on Add Trial and follow the previous set up flow. 
 
 3. Get experiment unique link. 
 
@@ -140,12 +162,10 @@ This way, if the management task ID is c266f00c-e42a-blabla-460310c5aa34, the li
 
 **2. How do I download experiment data?**
 
-In order to download the data, you'd need to go on this link and login with your credentials: 
-https://www.emtray.com/api-auth/login/?next=/api/v1/ 
+To download the data, you need to do to Home>Participant>Participants. 
 
-There, you need to click on the **exercise-reports** link, then click on **exerciseReportsUrl** link that corresponds to your exercise ID, and then click on the **downloadCsvUrl** link. 
+If you want to download granular data for specific participants, select the participant, click on Action and selected "Download CSV". 
 
-The .csv file should download in your browser. This file is unique per participant, so you would have to download all .csv's separately in order to have a full data set.
 
 
 
