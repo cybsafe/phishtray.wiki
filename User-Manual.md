@@ -1,17 +1,16 @@
 ​
 To request access for your organisation to use phishtray. Please email research@cybsafe.com.
-​
+
 The Admin application is where the magic happens - here you can create, view, update, and delete records (experiments, their dependencies (such as email texts, email replies, tasks), participants and admin users).
-​
+
 You can log in via www.emtray.com/admin with your given credentials. 
 ***
 # 1. Setting up a User
-​
+
 The intended audience for the following are super users (users who have full permissions on the platform).
-​
+
 Below, details how to add users to your organisation.
-​
-​
+
 The first step into creating a user is going to emtray.com/admin, and clicking on **users** (or simply going to https://www.emtray.com/admin/auth/user/ ). Everything should be straightforward from that point onwards: 
 ```
                  1. Choose a username
@@ -50,19 +49,19 @@ To set up an experiment, the experiment administrator needs to go through a numb
 3. Go to Exercises.
    
 ## 2.1 Copy and enhance an existing exercise
- 
-   If you want to use an experiment that has already been added to the platform and you have access to, you need to go to Home>Exercise>Exercises and select your experiment. 
-​
+
+If you want to use an experiment that has already been added to the platform and you have access to, you need to go to Home>Exercise>Exercises and select your experiment. 
+
 Click on the experiment ID and click on "Copy Exercise". A copy of the exercise will be made so you can deploy it within your organisation. Any administrator user within your organisation will be able to see and edit this experiment.
 ​
 ## 2.2 Creating a new exercise
 ​
 ### 2.2.1 Create new exercise
 Go to Home>Exercise>Exercises and click "add exercise"
-​
+
 Here, you will add all the information about demographics, emails to appear during exercise, the length of the exercise and information to appear to participants at baseline and at debrief.
-​
-To make edits to exisiting demographic info, exercise emails, files, replies and webpages can be done so on the admin homepage.
+
+To make edits to existing demographic info, exercise emails, files, replies and webpages can be done so on the admin homepage.
 ​
 ​
 ### 2.2.2 Adding demographics questions:
@@ -110,26 +109,26 @@ In this section, you can also edit the date and time the email was "received" to
 ### 2.2.4 Trials
 ​
 Add experiment trials
-       
+
 This feature was created to allow the testing of multiple similar experiments (i.e. experiments with a few extra emails but the same storyline, experiments with or without debrief etc).
-         
- If you want to create a trial for your experiment, click on Add Trial within the excerises tab and follow the previous set up flow. 
+
+If you want to create a trial for your experiment, click on Add Trial within the excerises tab and follow the previous set up flow. 
 ​
 ​
 ***
 #  3. Phishtray for training purposes
 To provide detailed training to participants about their anti-phishing ability.
-​
+
 You can add specific feedback per phishing email (see above).
-​
+
 You can also provide a "debrief" by ticking the debrief box on exercise tab.
-​
+
 There is some training provided by default, however to link to your own training, you can paste a link within "Training link". 
 ***
 ​
 # 4. Recommendations
 Phishtray works best in **Chrome Browser** on PC or Mac. It is currently not optimised for use on tablets or iPad.
-​
+
 It is also recommend to run Phishtray within incognito mode. 
 ​
 ​
