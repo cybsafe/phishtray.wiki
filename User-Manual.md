@@ -134,14 +134,14 @@ It is also recommend to run Phishtray within incognito mode.
 ​
 ***
 # FAQ
-**1. How do I send an experiment link to participants?**
+** 1. How do I send an experiment link to participants?**
 You need to copy the exercise id (found in **Home> Exercise> Exercises**) and add it on the emtray link.
 ​
 All experiment links will follow this particular structure: www.emtray.com/welcome/experiment_id .
 ​
 This way, if the management task ID is c266f00c-e42a-blabla-460310c5aa34, the link to the management demo task is www.emtray.com/welcome/c266f00c-e42a-blabla-460310c5aa34.
 ​
-**2. How do I download experiment data?**
+** 2. How do I download experiment data?**
 To download the data, you need to do to Home>Participant>Participants.
 ​
 There are two data files for each participant.
@@ -150,8 +150,8 @@ If you want to download granular data for specific participants, select the part
 ​
 To view data (such as answers to demographic questions), click on the participant ID. 
 ​
-**3. Can the "files"/"accounts" section be removed or can I request  modifications?**
+** 3. Can the "files"/"accounts" section be removed or can I request  modifications?**
 We don't currently offer modifications on the supported version of Phishtray. However, as Phishtray is open-source you are able to make any modifications. 
 ​
-**4. Can I record a participant's prolific ID**
+** 4. Can I record a participant's prolific ID**
 To store a participant's prolific ID in their data set, please use the following question with "demographic info": _Please enter your Prolific ID_
