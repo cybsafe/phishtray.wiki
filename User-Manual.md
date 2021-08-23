@@ -1,3 +1,4 @@
+​
 To request access for your organisation to use phishtray. Please email research@cybsafe.com.
 ​
 The Admin application is where the magic happens - here you can create, view, update, and delete records (experiments, their dependencies (such as email texts, email replies, tasks), participants and admin users).
@@ -12,18 +13,19 @@ Below, details how to add users to your organisation.
 ​
 ​
 The first step into creating a user is going to emtray.com/admin, and clicking on **users** (or simply going to https://www.emtray.com/admin/auth/user/ ). Everything should be straightforward from that point onwards: 
-​
+```
                  1. Choose a username
                  2. Choose a password
                  3. Confirm the password
                  4. Save
+```
 The platform will redirect you to a new user page where you can add more information about the user, such as:
-​
+```
                  1. First Name
                  2. Last Name
                  3. Email address
                  4. Organisation (if there isn't one, click on the Plus and create it).
-                 
+```
 Users will only be able to see platform wide experiments or experiments created within their organisation. If they don't belong to an organisation, they will only the platform wide experiments. No one will see the experiments they create either.
 ​
 By default, the user created is not an admin. They won't be able to log in to the admin panel. To do that, you must change their user permissions.
@@ -122,7 +124,7 @@ You can add specific feedback per phishing email (see above).
 ​
 You can also provide a "debrief" by ticking the debrief box on exercise tab.
 ​
-There is some training provided by default, however to link to your own training, you can paste a linke within "Training link"
+There is some training provided by default, however to link to your own training, you can paste a link within "Training link". 
 ***
 ​
 # 4. Recommendations
@@ -134,6 +136,7 @@ It is also recommend to run Phishtray within incognito mode.
 ​
 ***
 # FAQ
+​
 **1. How do I send an experiment link to participants?**
 You need to copy the exercise id (found in **Home> Exercise> Exercises**) and add it on the emtray link.
 ​
